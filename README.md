@@ -1,4 +1,4 @@
-# Tiptap Pagination – 10/10 Assignment Submission
+# Tiptap Pagination – Assignment Submission
 
 ## Overview
 This project demonstrates a **production-grade Tiptap editor** with **real-time pagination**, 
