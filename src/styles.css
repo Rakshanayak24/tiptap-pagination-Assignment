@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* WRAPPER */
+.editor-wrapper {
+  position: relative;
+  width: 794px; /* A4 width */
+  margin: 40px auto;
+  padding-bottom: 300px; /* extra space for pages */
+}
+
+/* PAGE BREAK LINE */
+.page-overlay {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  border-top: 1px dashed #d1d5db;
+  pointer-events: none;
+}
+
+/* PAGE NUMBER */
+.page-number {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* TIPTAP EDITOR */
+.editor {
+  min-height: 1120px; /* A4 page height */
+  padding: 96px;      /* 1 inch margins */
+  background: white;
+  border-radius: 6px;
+  outline: none;
+  line-height: 1.6;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  overflow: visible;
+}
+
+/* TYPOGRAPHY */
+.ProseMirror h1 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+.ProseMirror p {
+  font-size: 16px;
+}
